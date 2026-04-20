@@ -3,12 +3,16 @@
     font-family: Roboto, sans-serif, Arial, Helvetica, sans-serif;
 }
 
+.header-and-hero {
+    background-color: #1f2937;
+}
+
 header {
     display: flex;
     justify-content: space-around;
-    align-items: flex-end/*center;*/
-    text-decoration: none;
-    background-color: #1f2937;
+    align-items: center;
+    /*align-items: flex-end;*/
+   /* background-color: #1f2937;*/
     flex-wrap: wrap;
 }
 
@@ -17,6 +21,12 @@ header {
     flex-direction: column-reverse;
     gap: 0px;
     padding-top: 20px;
+}
+
+.logo-img {
+    border-color: #f9faf8;
+    border-style: solid;
+
 }
 
 .logo-text {
@@ -37,13 +47,20 @@ a {
     align-self: flex-end;
 }
 
+/*.hero {
+    background-color: #1f2937;
+}*/
+
+
 h1 {
     font-size: 48px;
     font-weight: 900;
+    color: #f9faf8;
 }
 
 .secondary-text {
     font-size: 18px;
+    color: #e5e7eb;
 }
 
 h2 {
