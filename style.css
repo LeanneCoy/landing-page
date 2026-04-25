@@ -4,6 +4,8 @@
     max-width: 1440px;
 }
 
+/*go through and change class names according to new ones in html, and tidy up code*/
+
 .header-and-hero {
     background-color: #1f2937;
 }
@@ -36,7 +38,8 @@ header {
     color: #f9faf8;
 }
 
-.links  {
+
+.nav-links  {
     display: flex;
     gap: 20px;
     padding-bottom: 30px;
@@ -54,12 +57,14 @@ a {
     padding-right: 200px;
     padding-bottom: 100px;
     margin-bottom: 50px;
-    gap: 20px;    
+    gap: 20px;
+    
 }
 
-.hero-info {
+.hero-content {
     display: flex;
     flex-direction: column;
+    
 }
 
 
@@ -70,7 +75,7 @@ h1 {
     margin-bottom: 10px;
 }
 
-.secondary-text {
+.sub-text {
     font-size: 18px;
     color: #e5e7eb;
     margin-top: 0px;
@@ -84,7 +89,10 @@ button {
     color: #e5e7eb;
 }
 
-
+.hero-img {
+    max-width: 100%;
+    height: auto;
+}
 
 h2 {
     font-size: 36px;
@@ -92,36 +100,38 @@ h2 {
     text-align: center;
 }
 
-.information {
+
+.information-block {
     display: flex;
-    /*justify-content: space-around;*/
-    /*gap: 20px;*/
     padding-bottom: 50px;
+    margin-left: 100px;
+    margin-right: 100px
     
 }
 
-.info {
+.info-card {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
     flex-wrap: wrap;
+    
 }
 
-.img {
+.info-card-img {
     border-color: #3882f6;
     border-radius: 10px;
     border-style: solid;
 }
 
-.info-text {
+.info-card-text {
     padding-left: 50px;
     padding-right: 50px;
     margin-bottom: 50px;
 }
 
 
-.quote {
+.quote-block {
     font-size: 36px;
     font-weight: 300;
     font-style: italic;
@@ -129,37 +139,46 @@ h2 {
     padding: 100px;
 }
 
-.quote-name {
+.quote-by {
     font-size: 24px;
     text-align: right;
     padding-right: 100px;
 }
 
-.call-to-action {
+.action-block {
     display: flex;
-    border: #3882f6;
-    border-style: solid;
     justify-content: center;
-    /*width: 900px;*/
-    padding: 20px;
     margin-top: 100px;
     margin-bottom: 100px;
-    margin-left: 150px;
-    margin-right: 150px;
+    gap: 20px;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding: 40px;
     background-color: #3882f6;
-
 }
 
-.call-to-action-info {
+.action-block-content {
     display: flex;
     flex-direction: column;
-
-
+    color: #e5e7eb;
+    padding-left: 20px;
 
 }
 
-.sign-up {
+h3 {
+    margin-bottom: 0px;
+    margin-top: 10px;
+    margin-right: 20px;
+
+}
+
+.action-block-button {
     align-self: center;
+    border-color: #f9faf8;
+    border-style: solid;
+    width: 130px;
+    height: 30px;
+    margin-right: 20px;    
 }
 
 footer {

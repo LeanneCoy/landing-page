@@ -6,14 +6,15 @@
     <title>Snakes are awesome</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body> 
     <div class="header-and-hero">
         <header>
             <div class="logo">
                 <p class="logo-text">SAA</p>
                 <img class="logo-img" src="img/snake-close-up.jpg" alt="" width="auto" height="50px">
             </div>
-            <div class="links">
+            
+            <div class="nav-links">
                 <a href="#">Header link one</a>
                 <a href="#">Header link two</a>
                 <a href="#">Header link three</a>
@@ -22,54 +23,57 @@
     
     <main>
         <section class="hero">
-            <div class="hero-info">
+            
+            <div class="hero-content">
                 <h1>Snakes are awesome!</h1>
                 <!--fix issue with image not resizing when webpage shrinks-->
-                <p class="secondary-text">Snakes are one of the most misunderstood creatures on this planet. This webpage will help to give you a different opinion on these majestic creatures and turn any fear you have to awe and wonder.</p>
+                <p class="sub-text">Snakes are one of the most misunderstood creatures on this planet. This webpage will help to give you a different opinion on these majestic creatures and turn any fear you have to awe and wonder.</p>
                 <button>Sign Up</button>
             </div>
-            <img src="img/red-snake.jpg" alt="A close up image of a red snake on a black background." width="500px" height="auto">
+            <img class="hero-img" src="img/red-snake.jpg" alt="A close up image of a red snake on a black background."> <!-- width="500px" height="auto"-->
         </section>
     </div>
 
         <section>
             <!--add divs with classes for each image and text-->
             <h2>Information about snakes.</h2>
-            <div class="information">
-
-                <div class="info">
-                    <img class="img" src="img/blue-eyed-snke.jpg" alt="" height="160px" width="160px">
-                    <p class="info-text">There are over 3,000 species of snakes, ranging from tiny burrowers to massive constrictors.</p>
+            <!-- change to information-cards-->
+            <div class="information-block">
+                
+                 
+                <div class="info-card">
+                    <img class="info-card-img" src="img/blue-eyed-snke.jpg" alt="" height="160px" width="160px">
+                    <p class="info-card-text">There are over 3,000 species of snakes, ranging from tiny burrowers to massive constrictors.</p>
                 </div>
 
-                <div class="info">
-                    <img class="img" src="img/blue-snake.jpg" alt="A bright blue snake on a tree branch." height="160px" width="160px">
-                    <p class="info-text">Snakes are cold-blooded and have specialized jaws for swallowing prey whole.</p>
+                <div class="info-card">
+                    <img class="info-card-img" src="img/blue-snake.jpg" alt="A bright blue snake on a tree branch." height="160px" width="160px">
+                    <p class="info-card-text">Snakes are cold-blooded and have specialized jaws for swallowing prey whole.</p>
                 </div>
 
-                <div class="info">
-                    <img class="img" src="img/green-tree-snake.jpg" alt="Green snake wrapped around a small tree branch." height="160px" width="160px">
-                    <p class="info-text">Snakes grow continously, periodically shedding their skin by rubbing against rough objects.</p>
+                <div class="info-card">
+                    <img class="info-card-img" src="img/green-tree-snake.jpg" alt="Green snake wrapped around a small tree branch." height="160px" width="160px">
+                    <p class="info-card-text">Snakes grow continously, periodically shedding their skin by rubbing against rough objects.</p>
                 </div>
 
-                <div class="info">
-                    <img class="img" src="img/white-spotted-snake.jpg" alt="" height="160px" width="160px">
-                    <p class="info-text">Despite lacking limbs, they move quickly using muscular contractions, supported by ventral scales.</p>
+                <div class="info-card">
+                    <img class="info-card-img" src="img/white-spotted-snake.jpg" alt="" height="160px" width="160px">
+                    <p class="info-card-text">Despite lacking limbs, they move quickly using muscular contractions, supported by ventral scales.</p>
                 </div>
             </div>
         </section>
-
-        <section class="quote">
+        
+        <section class="quote-block">
             <blockquote cite="https://www.michaeljacksonslegacy.org/michael/michael-jackson-in-his-own-words/#:~:text=Acting,1982">"Snakes are very misunderstood. Snakes I suggest, may be the oldest victims of bad press."</blockquote> 
-            <p class="quote-name">- Michael Jackson</p>
+            <p class="quote-by">- Michael Jackson</p>
         </section>
-
-        <section class="call-to-action">
-            <div class="call-to-action-info">
+        
+        <section class="action-block">
+            <div class="action-block-content">
                 <h3>Call to action! It's time!</h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, explicabo magni voluptates quos illo quisquam possimus dicta.</p>
             </div>
-            <button class="sign-up">Sign Up</button>
+            <button class="action-block-button">Sign Up</button>
         </section>
     </main>
     <footer>Copyright &#169; Snakes Are Awesome 2026</footer>
